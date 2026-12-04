@@ -13,7 +13,7 @@ My research interests:
 - AI coding agents, agentic AI systems, LLM evaluation and code reasoning, LLM fine-tuning and post-training.
 - AI and software engineering, synthetic data generation, software testing (flaky test detection & repair, mutation testing), and genetic algorithms.
 
-My work has been published at multiple top SE venues (FSE, ICSE, ISSTA, TSE, etc.).
+My work has been published at multiple top SE venues (FSE, ICSE, ISSTA, TSE, etc.). I was selected as an EECS Rising Star in 2026.
 
 
 Experience
@@ -92,13 +92,14 @@ Ruixin Wang, **Yang Chen**, and Wing Lam.
 -----
 - Transforming Test Suites into Croissants. ISSTA'23 (Seattle, WA, USA, July 2023). -->
 
-Selected Grants
+Honors & Grants
 ----
+- EECS Rising Star 2026
 - ACM SIGSOFT CAPS Grant for [ISSTA 2023](https://conf.researchr.org/home/issta-2023) & [ICSE 2024](https://conf.researchr.org/home/icse-2024) & [ISSTA 2024](https://2024.issta.org)
 
 Service
 -----
-- Reviewer: MSR 2024 & TSE 2025
+- Reviewer: MSR 2024 & TOSEM 2025 & TOSEM 2026 & SANER 2027
 - Junior Program Committee: [MSR 2024](https://2024.msrconf.org) 
 - Artifact Evaluation Committee: [ISSTA 2024](https://conf.researchr.org/home/issta-2024) & [ISSTA2025](https://conf.researchr.org/home/issta-2025)
 - Student Volunteer: [ICSE 2022](https://conf.researchr.org/home/icse-2022) & [ISSTA 2023](https://conf.researchr.org/home/issta-2023) 
